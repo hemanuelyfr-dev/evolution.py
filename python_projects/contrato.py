@@ -8,5 +8,5 @@ while True:
     if validar_name(name_comp):
         break
     else:
-        print('Nome invalido!\nNao pode conter numeros e caracteres especiais no nome.Tente n(vamente!')
+        print('Nome invalido!\nNao pode conter numeros e caracteres especiais no nome.Tente novamente!')
         
